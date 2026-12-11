@@ -1,0 +1,38 @@
+{
+  "name": "clover-browser",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Clover Browser — a mint-green Chromium desktop browser.",
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^40.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "site.craby.clover",
+    "productName": "Clover Browser",
+    "directories": { "output": "release" },
+    "files": ["src/**/*", "package.json"],
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "publish": [{
+      "provider": "github",
+      "owner": "baltity",
+      "repo": "clover-browser"
+    }]
+  },
+  "dependencies": {
+    "electron-updater": "^6.6.2"
+  }
+}
