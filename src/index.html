@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src https: http:;">
+  <title>Clover Browser</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="titlebar">
+    <div class="brand"><span class="clover-mark">✿</span><span>Clover</span></div>
+    <div class="window-caption">A little more room to explore.</div>
+    <div class="window-space"></div>
+  </header>
+  <section class="tabs-row">
+    <div id="tabs" class="tabs" role="tablist" aria-label="Browser tabs"></div>
+    <button id="new-tab" class="new-tab" title="New tab" aria-label="New tab">+</button>
+  </section>
+  <nav class="toolbar" aria-label="Browser controls">
+    <div class="nav-buttons">
+      <button id="back" class="tool-button" title="Back" aria-label="Back">‹</button>
+      <button id="forward" class="tool-button" title="Forward" aria-label="Forward">›</button>
+      <button id="reload" class="tool-button" title="Reload" aria-label="Reload">↻</button>
+      <button id="home" class="tool-button" title="Home" aria-label="Home">⌂</button>
+    </div>
+    <form id="address-form" class="address-wrap">
+      <span class="lock">⌕</span>
+      <input id="address" autocomplete="off" spellcheck="false" placeholder="Search or enter an address" aria-label="Address and search">
+      <button class="bookmark-button" type="button" id="bookmark" title="Bookmark this page">☆</button>
+    </form>
+    <button id="menu" class="profile-button" title="Clover menu">•••</button>
+  </nav>
+  <main id="browser-area">
+    <section id="welcome" class="welcome">
+      <div class="welcome-orb"><span>✿</span></div>
+      <p class="eyebrow">A FRESH START</p>
+      <h1>Where to?</h1>
+      <form id="welcome-form" class="welcome-search">
+        <span>⌕</span>
+        <input id="welcome-input" autocomplete="off" placeholder="Search the web or enter a URL">
+        <button type="submit">Go</button>
+      </form>
+      <div class="quick-links">
+        <button data-url="https://www.google.com"><span class="quick-icon">G</span>Google</button>
+        <button data-url="https://www.youtube.com"><span class="quick-icon">▶</span>YouTube</button>
+        <button data-url="https://github.com"><span class="quick-icon">⌘</span>GitHub</button>
+      </div>
+      <p class="welcome-note">Simple by nature. Ready for anything.</p>
+    </section>
+  </main>
+  <section id="update-banner" class="update-banner" hidden aria-live="polite">
+    <span id="update-message">An update is ready.</span>
+    <button id="update-install" type="button">Restart to update</button>
+    <button id="update-dismiss" class="update-dismiss" type="button" aria-label="Dismiss update notice">×</button>
+  </section>
+  <footer class="statusbar"><span class="status-dot"></span><span id="status">Clover is ready</span><span class="version" id="version"></span></footer>
+  <script src="renderer.js"></script>
+</body>
+</html>
