@@ -70,3 +70,34 @@ webview { width:100%; height:100%; display:flex; background:#fff; }
 .update-banner button:hover { background:#478d62; }
 .update-banner .update-dismiss { padding:4px 8px; background:transparent; color:#648b72; font-size:18px; }
 button:disabled { opacity:.35; cursor:default; }
+
+:root{color-scheme:dark;--bg:#111714;--sidebar:#171f1b;--sidebar-deep:#202b24;--surface:#26332b;--surface-soft:rgba(255,255,255,.045);--ink:#e4eee7;--muted:#91a99a;--line:rgba(190,224,200,.12);--accent:#a9edbf}
+body{color:#e4eee7;background:#111714}
+.titlebar,.sidebar,.main-panel{background:#171f1b}
+.brand{color:#e4eee7}.clover-mark{color:#a9edbf}.window-caption{color:#81988a}
+.sidebar{border-right-color:rgba(190,224,200,.12)}
+.side-icon{color:#9aafa0}.side-icon:hover,.side-icon:focus-visible{background:rgba(185,235,199,.1);color:#d9f6e1}
+.side-search{background:#202a24;border-color:rgba(190,224,200,.12)}
+.side-search:focus-within{background:#26332b;border-color:rgba(169,237,191,.35)}
+.side-search input{color:#e4eee7}.side-search input::placeholder{color:#81988a}
+.side-search button{background:rgba(255,255,255,.06);color:#a9edbf}
+.side-shortcuts button{background:rgba(255,255,255,.035)}
+.side-shortcuts button:hover{background:rgba(169,237,191,.09);border-color:rgba(190,224,200,.12)}
+.space-heading{color:#b5c8ba}.space-heading button{color:#81988a}
+.tab{color:#a8b9ad}.tab:hover{background:rgba(255,255,255,.045)}
+.tab.active{background:#26352c;border-color:rgba(169,237,191,.12);color:#effaf1}
+.tab-close{color:#91a99a}.tab-close:hover{background:rgba(169,237,191,.12);color:#e4eee7}
+.tab-favicon{background:#a9edbf}
+.new-tab,.bottom-action{color:#b8cabe}.new-tab:hover,.bottom-action:hover{background:rgba(169,237,191,.08)}
+.new-tab span{color:#a9edbf}.sidebar-bottom{border-top-color:rgba(190,224,200,.12)}
+#browser-area{background:#101512;border-color:rgba(169,237,191,.12);box-shadow:0 2px 8px rgba(0,0,0,.22)}
+.welcome{background:radial-gradient(ellipse at 50% 35%,#1b2b21 0%,#121a15 58%,#101512 100%)}
+.welcome-orb{background:linear-gradient(145deg,#294b35,#1e3828);box-shadow:0 14px 35px rgba(65,151,91,.13),inset 0 1px 0 rgba(255,255,255,.08);color:#a9edbf}
+.eyebrow{color:#83b896}h1{color:#d9f4e0}
+.welcome-search{border-color:rgba(169,237,191,.16);background:#1b2820;box-shadow:0 8px 30px rgba(0,0,0,.16)}
+.welcome-search span{color:#8fc9a1}.welcome-search input{color:#e4eee7;background:transparent}.welcome-search input::placeholder{color:#82998a}
+.welcome-search button{background:#a9edbf;color:#183c27}.welcome-note{color:#809b88}
+.statusbar{color:#91a99a}
+.update-banner{border-color:#315c40;background:#1d3325;color:#d9f4e0}
+.update-banner button{background:#62b980;color:#102719}.update-banner button:hover{background:#83d59c}
+.update-banner .update-dismiss{color:#a9edbf}
