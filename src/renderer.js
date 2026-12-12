@@ -145,6 +145,12 @@ $("welcome-form").addEventListener("submit", event => {
   navigate($("welcome-input").value);
 });
 $("new-tab").addEventListener("click", () => createTab());
+$("clear-tabs").addEventListener("click", () => {
+  for (const tab of tabs) if (tab.view) tab.view.remove();
+  tabs = [];
+  activeId = null;
+  createTab();
+});
 $("back").addEventListener("click", () => {
   const tab = activeTab();
   if (tab?.view?.canGoBack()) tab.view.goBack();
@@ -169,11 +175,11 @@ $("bookmark").addEventListener("click", () => {
   const tab = activeTab();
   if (!tab?.url) return;
   statusText.textContent = "Bookmark saved for this session";
-  $("bookmark").textContent = "★";
-  setTimeout(() => { $("bookmark").textContent = "☆"; }, 1200);
+  $("bookmark").textContent = "★ Bookmarked";
+  setTimeout(() => { $("bookmark").textContent = "☆ Bookmarks"; }, 1200);
 });
 $("menu").addEventListener("click", () => {
-  statusText.textContent = "Settings and profile features are coming in a later build";
+  statusText.textContent = "Clover menu — more options coming soon";
 });
 document.querySelectorAll("[data-url]").forEach(button => {
   button.addEventListener("click", () => navigate(button.dataset.url));
